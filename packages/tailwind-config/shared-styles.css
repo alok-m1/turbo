@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom color palette */
+  --color-blue-1000: #2a8af6;
+  --color-purple-1000: #a853ba;
+  --color-red-1000: #e92a67;
+  
+  /* Extended spacing scale */
+  --spacing-18: 4.5rem;
+  --spacing-88: 22rem;
+  
+  /* Custom font sizes */
+  --font-size-2xs: 0.625rem;
+  --font-size-3xl: 1.875rem;
+  
+  /* Custom border radius */
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  
+  /* Custom shadows */
+  --shadow-soft: 0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04);
+  --shadow-medium: 0 4px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .bg-gradient-radial {
+    background: radial-gradient(var(--tw-gradient-stops));
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
